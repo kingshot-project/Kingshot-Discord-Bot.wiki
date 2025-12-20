@@ -1,6 +1,7 @@
 # Index
 
-[🏠 Home](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki)  
+[🏠 Home](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki)
+[🌟 Features](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Features)
 [🛠️ Changelog](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Changelog)
 
 ## Prerequisites
@@ -15,5 +16,4 @@
    - [🚩 Custom Flags](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Optional-Flags)
 
 ## Others
-   - [⬆️ Upgrading Legacy Installations](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Upgrading-Legacy-Installations)
-   - [⚠️ Common Issues](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Common-Issues)
+   - [🛠️ Getting Help](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Getting-Help)
