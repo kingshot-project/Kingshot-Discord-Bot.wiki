@@ -1,4 +1,4 @@
-## 🛠️ Version v1.4.0 (Current)
+## 🛠️ v1.4.0 (Current)
 
 ### Bot Core
 - Graceful shutdown with Ctrl+C handling implemented (no more confusing exit tracebacks)
@@ -136,18 +136,18 @@
 - Various code optimizations and dead-code cleanup
 - Squashed many other bugs (see closed issues)
 
-##  🛠️ Version v1.3.0
+##  🛠️ v1.3.0
 
-### 📋 TL;DR Summary
-- 🖼️ Gift Codes are now shared and distributed via API
-- 👥 Minister Scheduling system for KvK prep
-- 📊 Attendance tracking system for all events
-- 🔐 Centralized Login Handler for API operations
-- ⚡ Alliance and Control systems completely overhauled for speed
-- ♻️ Repair option to fix any issues with missing files added
-- ⚠️ Beta option to pull the latest repository code directly
+### TL;DR Summary
+- Gift Codes are now shared and distributed via API
+- Minister Scheduling system for KvK prep
+- Attendance tracking system for all events
+- Centralized Login Handler for API operations
+- Alliance and Control systems completely overhauled for speed
+- Repair option to fix any issues with missing files added
+- Beta option to pull the latest repository code directly
 
-### 🔄 Update System Overhaul
+### Update System Overhaul
 - **Added a few new options:**
   - `--beta` flag to pull directly from repository.
   ⚠️ **This runs unstable code:** Use at your own risk!
@@ -155,7 +155,7 @@
 - Smart update system compares files via SHA hashing - only replaces changed files
 - If requirements or cogs are missing, the bot will load but advise to run `--repair` option
 
-### 🤝 Alliance Improvements
+### Alliance Improvements
 
 #### Performance & Reliability
 - Member add operations are now faster: **1 member per 2 seconds** without interruption
@@ -168,7 +168,7 @@
 - Smart validation checks if members already exist before API calls
 - Improved progress tracking with cleaner embed updates
 
-### 🎛️ Control System Overhaul
+### Control System Overhaul
 
 #### Speed Improvements
 - Alliance control operations are now faster: **1 member per 2 seconds** without interruption
@@ -182,7 +182,7 @@
 - Auto-removes invalid IDs (error 40004) from database
 - Tracks all removed IDs for audit purposes
 
-### 🎁 Gift Operations Upgrade
+### Gift Operations Upgrade
 
 #### Interface Improvements
 - Reorganized menu with new `Settings` button containing:
@@ -200,7 +200,7 @@
 - Error breakdown added if any errors occurred during redemption
 - For more details on errors, please check `log/gift_ops.txt`
 
-### 🔐 Login Handler (New Cog)
+### Login Handler (New Cog)
 
 #### Centralized API Management
 - Controls all Gift API login operations
@@ -208,7 +208,7 @@
 - Queue system prevents operation overlap
 - Currently used by alliance cogs - more integrations coming!
 
-### 📊 Attendance System (New Cog)
+### Attendance System (New Cog)
 *Enhanced version of Leo's custom cog*
 
 #### Event Tracking Features
@@ -226,7 +226,7 @@
 - `View Attendance` - Review and export existing reports
 - `Settings` - Switch between matplotlib and text reports
 
-### 👥 Minister Scheduling (New Cog)
+### Minister Scheduling (New Cog)
 *Enhanced version of Destrimna's custom cog*
 
 #### SvS Prep Management
@@ -249,18 +249,18 @@
 - FIDs are now called IDs to avoid confusion (as they always should have been).
 - Many minor changes and fixes.
 
-## 📜 Version History
+## Version History
 
-### V1.1.1
+### 🛠️ v1.1.1
 - Changes the bot updater to point to the new kingshot-project repository.
 - Updates the windowsAutoRun.bat script to provide choice of which bot to install (WOS or KS).
 
-### V1.1.0
+### 🛠️ v1.1.0
 - Significant modification of `main.py`, migrating to a new and improved Github Release-based update system. No replacement of `main.py` is needed, just restart the bot running V1.0 and it will prompt to update.
 - Integration of all the latest features and fixes from the [Whiteout Bot](https://github.com/whiteout-project/bot) as appropriate. Too many changes and enhancements to list here - see the patch notes section of the Whiteout Bot for details. All features up to 1.2.0 are integrated except Gift Code redemption changes.
 - Cosmetic changes to emojis and terminology, removed old references to Whiteout-specific terms.
 
-### V1.0 (Initial Port)
+### 🛠️ v1.0.0 (Initial Port)
 - Initial release designed for Kingshot
 - All API endpoints optimized for Kingshot integration
 - Independent update system
