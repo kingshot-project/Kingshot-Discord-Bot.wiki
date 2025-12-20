@@ -34,4 +34,4 @@ The bot can be installed in various different environments, such as locally or i
 
 # ⚠️ Troubleshooting
 
-Head to the [Common Issues](https://github.com/kingshot-project/bot/wiki/Common-Issues) page, or join [our discord server](https://discord.gg/apYByj6K2m) for support.
+Head to the [Getting Help](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Getting-Help) page for details, or join [our discord server](https://discord.gg/apYByj6K2m) for support.
