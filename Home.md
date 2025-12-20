@@ -29,8 +29,8 @@ The bot can be installed in various different environments, such as locally or i
 
 | Category | Examples | Link |
 | --- | --- | --- |
-| Local | Windows, macOS, Linux | [Guide](https://github.com/kingshot-project/bot/wiki/Local-Installation) |
-| Docker | Docker Desktop / Compose | [Guide](https://github.com/kingshot-project/bot/wiki/Docker-Installation) |
+| Local | Windows, macOS, Linux | [Guide](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Local-Installation) |
+| Docker | Docker Desktop / Compose | [Guide](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Docker-Installation) |
 
 # ⚠️ Troubleshooting
 
