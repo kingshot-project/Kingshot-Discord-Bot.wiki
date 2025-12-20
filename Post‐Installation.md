@@ -24,5 +24,3 @@
     * Set up alerts for your in-game events using `Other Features` -> `Notification System` -> `Set Time`.
     * Keep track of event attendance using the `Other Features` -> `Attendance System` functionality.
     * Organize SvS prep week minister positions using `Other Features` -> `Minister Scheduling`.
-    
-> If you encounter issues with the bot, you can open an issue on Github or [join our Discord](https://discord.gg/apYByj6K2m) for assistance. We are always happy to help!
