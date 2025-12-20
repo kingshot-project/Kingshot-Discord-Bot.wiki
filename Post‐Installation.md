@@ -1,10 +1,14 @@
 ## 🧹 Post-Installation
 
-1.  **🏰 Set up your Alliance(s):**
+1.  **🔧 Run `/settings` in Discord:**
+    *   Run `/settings` for the bot in Discord for the first time to configure yourself as the global admin.
+    *   Run `/settings` again afterwards to access the bot menu and configure it.
+
+2.  **🏰 Set up your Alliance(s):**
     * Once you access the bot menu, you'll want to create one or more Alliance(s) via `Alliance Operations` -> `Add Alliance`.
     * `Control Interval` determines how often the bot will update names and town center level changes. Once or twice a day should be sufficient.
 
-2.  **👥 Add Members to your Alliance(s):**
+3.  **👥 Add Members to your Alliance(s):**
     * Add members manually to the alliance(s) you created via `Member Operations` -> `Add Member`.
     * You can set up a channel where members can add themselves via `Other Features` -> `ID Channel` -> `Create Channel`.
     * Members must be added using their in-game ID, found on their in-game profile.
@@ -12,7 +16,7 @@
       * Manually collect the IDs from in-game via your members' profiles.
       * Ask all members to post their IDs in your configured ID Channel.
 
-3.  **🤖 Use the Bot as you like...**
+4.  **🤖 Use the Bot as you like...**
   
     With your alliance(s) populated, you can make use of other features. Some examples follow...
     * Assign alliance-specific admins via `Bot Operations` -> `Add Admin`.
