@@ -1,8 +1,8 @@
 # Index
 
-[🏠 Home](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki)
-[🌟 Features](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Features)
-[🛠️ Changelog](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Changelog)
+[🏠 Home](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki)  
+- [🌟 Features](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Features)  
+- [🛠️ Changelog](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Changelog)
 
 ## Prerequisites
    - [📲 Creating a Discord Application](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Creating-a-Discord-Application)
