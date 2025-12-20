@@ -5,6 +5,7 @@
 - [🛠️ Changelog](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Changelog)
 
 ## Prerequisites
+   - [⚠️ System Requirements](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/System-Requirements)
    - [📲 Creating a Discord Application](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Creating-a-Discord-Application)
 
 ## Installation
