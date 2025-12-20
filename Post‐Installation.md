@@ -1,0 +1,24 @@
+## 🧹 Post-Installation
+
+1.  **🏰 Set up your Alliance(s):**
+    * Once you access the bot menu, you'll want to create one or more Alliance(s) via `Alliance Operations` -> `Add Alliance`.
+    * `Control Interval` determines how often the bot will update names and town center level changes. Once or twice a day should be sufficient.
+
+2.  **👥 Add Members to your Alliance(s):**
+    * Add members manually to the alliance(s) you created via `Member Operations` -> `Add Member`.
+    * You can set up a channel where members can add themselves via `Other Features` -> `ID Channel` -> `Create Channel`.
+    * Members must be added using their in-game ID, found on their in-game profile.
+    * There are several ways to get members added to the bot:
+      * Manually collect the IDs from in-game via your members' profiles.
+      * Ask all members to post their IDs in your configured ID Channel.
+
+3.  **🤖 Use the Bot as you like...**
+  
+    With your alliance(s) populated, you can make use of other features. Some examples follow...
+    * Assign alliance-specific admins via `Bot Operations` -> `Add Admin`.
+    * Configure the `Gift Code Operations` -> `Gift Code Settings` -> `Automatic Redemption` for your alliance(s) to redeem gift codes for all members as soon as they are added/obtained.
+    * Set up alerts for your in-game events using `Other Features` -> `Notification System` -> `Set Time`.
+    * Keep track of event attendance using the `Other Features` -> `Attendance System` functionality.
+    * Organize SvS prep week minister positions using `Other Features` -> `Minister Scheduling`.
+    
+> If you encounter issues with the bot, you can open an issue on Github or [join our Discord](https://discord.gg/apYByj6K2m) for assistance. We are always happy to help!
