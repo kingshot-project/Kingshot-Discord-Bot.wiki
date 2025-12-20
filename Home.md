@@ -6,7 +6,7 @@ Welcome to The Kingshot Project Bot wiki! Here there are guides for how to set u
 
 Before installing the bot, you need to create a Discord Bot Account. You can do this by following the steps [here](https://github.com/kingshot-project/bot/wiki/Creating-a-Discord-Application), and save the bot token somewhere safe for use later in the installation steps.
 
-You can find system requirements for the bot [here](https://github.com/kingshot-project/bot/wiki/System-Requirements).
+You can find system requirements for the bot [here](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/System-Requirements).
 
 # ☁️ Hosting Providers
 
