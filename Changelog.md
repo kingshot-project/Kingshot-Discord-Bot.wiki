@@ -1,4 +1,19 @@
-## 🛠️ v1.4.0 (Current)
+## 🛠️ v1.4.1 (Current)
+
+Quick patch for Python 3.14+ support along with some important fixes.
+
+- The event templates were updated with proper thumbnails for each event type
+- Python 3.14+ compatibility with the latest packages
+- Announcement channel support for Wizard, Schedule Boards & notification channel selection
+- New `{tag}` variable for mentions with warning for improper `@tag` usage
+- Option to reset notification event templates to default
+- Invalid ID removal now requires 3 consecutive API errors to prevent false deletions
+- Fixed custom template images & thumbnails not being used in Wizard
+- Fixed Mercenary Prestige/Caesares Fury boss schedule (now repeats every 3 weeks)
+- Fixed ID channel scanning wrong time window on startup & silenced exception reactions
+- A few other minor bug fixes
+
+## 🛠️ v1.4.0
 
 ### Bot Core
 - Graceful shutdown with Ctrl+C handling implemented (no more confusing exit tracebacks)
