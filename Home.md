@@ -2,6 +2,8 @@
 
 Welcome to The Kingshot Project Bot wiki! Here there are guides for how to set up the bot locally, or on common hosting services.
 
+See the [Features](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Features) page for an overview of what the bot can do.
+
 # 🖥️ Prerequisites
 
 Before installing the bot, you need to create a Discord Bot Account. You can do this by following the steps [here](https://github.com/kingshot-project/bot/wiki/Creating-a-Discord-Application), and save the bot token somewhere safe for use later in the installation steps.
@@ -31,6 +33,8 @@ The bot can be installed in various different environments, such as locally or i
 | --- | --- | --- |
 | Local | Windows, macOS, Linux | [Guide](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Local-Installation) |
 | Docker | Docker Desktop / Compose | [Guide](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Docker-Installation) |
+
+Once installed, see [Post-Installation](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Post%E2%80%90Installation) for first-run setup and how to configure your alliances, members, and notifications.
 
 # ⚠️ Troubleshooting
 
