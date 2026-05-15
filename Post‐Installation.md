@@ -1,26 +1,36 @@
+# Post‐Installation
+
 ## 🧹 Post-Installation
 
 1.  **🔧 Run `/settings` in Discord:**
-    *   Run `/settings` for the bot in Discord for the first time to configure yourself as the global admin.
+
+    *   Run `/settings` for the bot in Discord for the first time to configure yourself as the Bot Owner.
     *   Run `/settings` again afterwards to access the bot menu and configure it.
 
 2.  **🏰 Set up your Alliance(s):**
-    * Once you access the bot menu, you'll want to create one or more Alliance(s) via `Alliance Operations` -> `Add Alliance`.
-    * `Control Interval` determines how often the bot will update names and town center level changes. Once or twice a day should be sufficient.
+
+    *   From the main menu, click `Alliances` → `+ Add Alliance`.
+    *   Once an alliance exists, you'll land in its **Alliance Hub**.
+    *   Click `Sync Settings` to configure how often the bot updates member nicknames and town center levels. Once or twice a day is usually sufficient.
 
 3.  **👥 Add Members to your Alliance(s):**
-    * Add members manually to the alliance(s) you created via `Member Operations` -> `Add Member`.
-    * You can set up a channel where members can add themselves via `Other Features` -> `ID Channel` -> `Create Channel`.
-    * Members must be added using their in-game ID, found on their in-game profile.
-    * There are several ways to get members added to the bot:
-      * Manually collect the IDs from in-game via your members' profiles.
-      * Ask all members to post their IDs in your configured ID Channel.
+
+    *   From the Alliance Hub with your alliance selected, click `Manage Members` → `Add Members`. You can paste multiple IDs at once.
+    *   Members are identified by their in-game ID, found on their in-game profile.
+    *   You can add members in three ways:
+        *   **Manually** — Alliance Hub → `Manage Members` → `Add Members`. You can paste multiple IDs at once.
+        *   **Via an ID Channel** — Alliance Hub → `Channel Setup` → set an **ID Channel**. Anyone posting an ID there will be added automatically.
+        *   **Self-registration** — Enable `/register` so members can add themselves without a dedicated channel.
 
 4.  **🤖 Use the Bot as you like...**
-  
+
     With your alliance(s) populated, you can make use of other features. Some examples follow...
-    * Assign alliance-specific admins via `Bot Operations` -> `Add Admin`.
-    * Configure the `Gift Code Operations` -> `Gift Code Settings` -> `Automatic Redemption` for your alliance(s) to redeem gift codes for all members as soon as they are added/obtained.
-    * Set up alerts for your in-game events using `Other Features` -> `Notification System` -> `Set Time`.
-    * Keep track of event attendance using the `Other Features` -> `Attendance System` functionality.
-    * Organize SvS prep week minister positions using `Other Features` -> `Minister Scheduling`.
+
+    *   Assign additional admins (Global, Server, or Alliance level) via `Permissions` → `Add Admin` from the main menu.
+    *   Configure `Gift Codes` → `Automatic Redemption` for your alliance(s) to redeem gift codes for all members as soon as they are added/obtained.
+    *   Set up alerts for your in-game events using `Notifications` → `Setup Wizard` or configure your own custom alerts.
+    *   Keep track of event attendance using `Attendance` feature.
+    *   Track Bear Hunt damage rankings from screenshots using `Bear Tracking`.
+    *   Organize KvK prep week minister positions using `Minister Scheduling`.
+    *   Customize the look of the bot (icons, colors, dividers) under `Themes`.
+    *   Manage database backups, view system health, request support, and check for updates under `Maintenance`.
