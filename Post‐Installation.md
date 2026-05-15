@@ -1,5 +1,3 @@
-# Post‐Installation
-
 ## 🧹 Post-Installation
 
 1.  **🔧 Run `/settings` in Discord:**
