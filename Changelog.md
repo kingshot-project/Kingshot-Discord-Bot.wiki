@@ -1,3 +1,167 @@
+# 🛠️ Version v2.0.1
+
+### 📸 Attendance
+
+* Players who score 0 points in Swordland Showdown and Tri-Alliance Clash are now automatically marked Absent, and you can mark players absent manually too.
+* New CSV member import for adding lots of members at once.
+* You can now delete an attendance event uploaded by mistake.
+* Much better screenshot reading: improved handling of non-English names (Arabic, etc.), names mixed with numbers, and players shown without a score.
+* Smarter duplicate-name matching so same-named players land on the right person.
+* Fixed combat power being overwritten with event points.
+* Fewer pop-ups while reviewing; they now appear only when you actually change a player match.
+
+### 🐻 Bear Tracking
+
+* Fixed row editing not picking up the ID you typed.
+* Adding an ID now confirms the player it matched.
+* Added a note that bear mails only list the top ~10 players by damage.
+
+### 🩺 Reliability & self-hosting
+
+* Fixed OCR not working properly on headless (cloud/VPS) servers.
+* Fixed high CPU usage and crashes on low-memory VPS hosts.
+* Fixed installs failing with "no space left" on some VPS hosts even when disk was actually free.
+* Snappier menus and general performance improvements, plus automatic cleanup of leftover update files.
+
+# 🛠️ Version v2.0.0 (included in v2.0.1 Release)
+
+### 📋 TL;DR
+
+* 🏠 **Main Menu refactor** — the old "Settings" menu is now a unified Main Menu across the whole bot
+* 📸 **Attendance OCR** — upload in-game event mail screenshots and the bot logs who showed up along with their scores
+* 🐻 **Bear Hunt damage tracking** — record total and individual damage by uploading screenshots
+* 💪 **Power & Combat Power tracking** — pulled from attendance screenshots, including per-alliance power rankings
+* 🩺 **Bot Health dashboard** — API/DB status, system info, cleanup tools, bot and cog restart
+* 🤝 **Alliance Hub overhaul** — Alliances menu rebuilt for a cleaner flow with fewer clicks
+* 🔐 **Permissions overhaul** — clearer tier-based access with support for multiple global admins
+* 🎁 **Gift Code refactor** — split into focused parts, queue system, kinder to limited-resource hosts
+* 🌐 **Proxy support** for gift redemption calls, so Tovarex gets rate-limited less
+* 🎮 **Bot presence** — set the bot's Discord status/activity text yourself
+* 🛡️ **Self-healing main.py** — it got tired of your missing cogs, so it now fixes itself for you
+* 🛠️ **Better bot startup** — cleaner, clearer console output; only significant errors show up on the console
+* ☕ **Bot Support & About** — one-click log gathering for tickets and a link to support caffeinated developers
+* 🐛 Many 'bug fixes' (aka feature improvements) and much-improved stability
+
+### 🏠 Main Menu Refactor
+
+* The old "Settings" menu is replaced by a unified Main Menu.
+* Cleaner routing and navigation across the bot and less clicking for the button you need.
+* The "Other Features" button is gone with its options moved where they actually belong.
+
+### 📸 Attendance OCR (New)
+
+Stop tracking attendance manually. Upload the in-game event registration and result mail screenshots for Foundry and Canyon Clash and more, validate and adjust briefly if needed, then save the results. Quick and efficient.
+
+* Reads your screenshots — supports Foundry Battle, Canyon Clash, Alliance Showdown, and Power Rankings mails. The bot pulls out the player names and numbers, matches them to your alliance roster, and shows you a quick review before saving.
+* Smart name matching — handles fancy/decorated nicknames and a wide variety of alphabets, learns from any corrections you make, and can fall back to matching by any player ID you specify.
+* A review-and-fix step — nothing is saved blindly. Check the matches, fix any issues, then submit. Saved events can be reopened and edited later as well.
+* Attendance history per player — see who's been showing up over time.
+* Reworked Attendance menu — now an alliance-scoped hub that ties session marking, history, and reports together.
+* Updates each member's Power and Combat Power whenever you process Foundry and Canyon Clash event registration screenshots.
+* Power shows up in the member list, a new Power Rankings view, the `/w` command and exports.
+* Power Rankings screenshots are supported too if you want to update rankings more often than Foundry/Canyon registration would permit.
+
+**Note:** Currently only supports English-language UI screenshots. Other languages will be included in the future.
+
+### 🐻 Bear Hunt Damage Tracking (New)
+
+* New Bear Track feature (idea and initial code by Destrimna) — records, views, and charts bear hunt damage per alliance.
+* Upload bear hunt screenshots — the bot reads the damage numbers and maps them to your registered members.
+* Smart name matching — just like attendance OCR, it handles fancy/decorated nicknames and a wide variety of alphabets, learns from any corrections you make, and can fall back to matching by any player ID you specify.
+* Smart OCR engine handling — the bot checks which OCR models are needed based on your alliance's player names and uses only those needed to successfully handle your alliance's names.
+* Re-run the read with a different OCR engine in case of any issues reading names.
+* Per-player damage history with hour / day / month filters, plus hunt views and damage charts.
+* Optional auto-delete of uploaded screenshots and a configurable review timeout.
+* Yes, this feature will eventually be merged into Attendance.
+
+**Note:** This feature already supports all in-game UI language screenshots.
+
+### 🩺 Bot Health (New)
+
+* A new Bot Health tracker with at-a-glance status for:
+  * API connectivity
+  * Database health
+  * System info
+* Restart controls — reload a single cog or the whole bot from the menu directly.
+* Cleanup tools to clear out old files and keep the bot running well.
+* Built so admins can self-diagnose without digging through logs directly.
+
+### 🤝 Alliance Hub Overhaul
+
+* The Alliances menus were rebuilt and unified for a cleaner flow with fewer clicks, including member tasks (transfers, removals, sync) which now live in one consistent alliance flow.
+* Opening the Alliances menu leads to an alliance selection drop-down along with buttons for global actions.
+* Selecting an alliance to manage opens the alliance-specific settings. Manage members, set up channels, modify settings, view member history and power rankings and more...
+* Alliance-related cogs were unified under a consistent `alliance_*` naming scheme:
+  * `id_channel` → `alliance_id_channel`
+  * `w` → `alliance_w_command`
+  * `logsystem` → `alliance_logs`
+  * `control` → `alliance_sync`
+* Confusing "Control" term renamed to "Sync", with options to auto-delete sync progress messages after completion and post the sync and change messages silently.
+
+### 🔐 Permissions System Overhaul
+
+* Rebuilt around a single, central permissions manager.
+* Clearer tier-based access: Owner / Global / Server / Alliance.
+* Multiple global admins are now supported, with quick and easy promotion.
+* Buttons you can't use are now consistently grayed out instead of complaining when clicked.
+* Standardized "you don't have permission" messaging everywhere.
+
+### 🎁 Gift Code Refactor
+
+* The one giant gift-code file was split into focused parts with redemption logic, settings, UI, and channel handling now separate; this makes it easier to maintain.
+* The redemption flow was tuned so it doesn't overwhelm low-resource hosts.
+* Entering a gift code manually now also queues it for auto-redemption.
+
+### 🛠️ Better Bot Startup
+
+* The console output at startup was completely reworked — clear phases, readable status, far less noise.
+* Startup, the live console display, and restart handling were split out of `main.py` into their own tidy pieces.
+* A big `main.py` cleanup — dead code trimmed and the startup steps made clearer.
+
+### 🎮 More Features & Fixes
+
+* Request Support can now bundle your logs into a single zip (sanitized of your sensitive bits), so you can drop it straight into a support thread with no further details and hope the underpaid developers will figure out what went wrong.
+* Updated About Project with project info, contributor links, and a link for anyone who wants to show their love for Python bot development.
+* When members self-register with `/register`, their Discord account gets tied to their in-game ID (shown in `/w` when available).
+* Added a manager that loads/unloads the image-reading (OCR) models intelligently on demand.
+* Implemented a central queue that runs heavy operations (gift redemption, member adds, OCR jobs) one at a time to avoid stepping over each other and overloading the bot.
+* Notification features renamed from `bear_trap_*` to `notification_*` so they're event-agnostic.
+* Set the bot's Discord status and activity text (e.g. "Playing Whiteout Survival") from the Maintenance menu.
+* Added `HTTPS_PROXY` support so redemption calls can route through a proxy.
+* Dropped in `main.py` with no `cogs/` folder? It now downloads the matching source and restarts itself, deploying itself in one step to avoid support headaches.
+* Advanced: the source URL can be overridden with `BOT_BOOTSTRAP_URL` (handy for forks and testing).
+* A new `tests` suite (pytest) guards against code regressions. Ships only to people cloning the repo with git (excluded from release downloads) and stays versioned alongside the code it tests.
+* Quieter connection handling — the bot no longer spams "connection issue" messages on brief API blips; it only alerts when the API genuinely appears down.
+* Automated testing (CI) jobs updated for the latest bot messaging changes.
+* No more notification spam when the bot loses access to a channel or gets kicked.
+* Bear Hunt & Attendance reviews no longer falsely "expire" — after you successfully submit (or cancel) a review, it stays put instead of getting overwritten with an "expired" notice hours later.
+* Alliance deletion cleaned up — deleting an alliance now reliably removes its members, and any orphans are detected on startup with one-click cleanup (or reassignment).
+* Upstream HTTP hiccups (403/429/502/503/504) treated as temporary, preventing wrongful "code invalid" marks.
+* Friendlier error handling in a few menus and standardized verbosity (print and log errors, log everything else).
+* `onnxruntime` engine for OCR and CAPTCHA moved over to the stable channel when running Python 3.14.
+* Lots of dead-code removal and structural cleanup.
+
+# 🛠️ Version v1.4.3 (included in v2.0.1 Release)
+- Added support for custom time ranges in the member change tracking (name/furnace change history)
+- Added option under Bot Operations > Control Settings to auto-delete Alliance Control messages (messages are still kept by default; enable on a per-alliance basis)
+- Added session timeouts, closure and various other code enhancements in an attempt to fix the bot crashing during redemption
+- Fixed the issues causing admins to be unable to view or edit Notifications
+
+# 🛠️ Version v1.4.2 (included in v2.0.1 Release)
+⚠️ Due to updated packages used by the bot, **this release requires Python 3.11+.** Please ensure you are using at least Python 3.11 before you update to this version of the bot, or you may encounter issues. ⚠️
+- **New Themes ("Pimp My Bot") cogs** with contributions from @G0DeSs76 and @bahraini69 
+    - Fully customize your bot with custom themes including dividers, colors and emoji customization.
+    - Import and export themes; different themes can be applied on different servers
+    - For details, please check: https://github.com/whiteout-project/bot/pull/76
+- **Permission system refactor** - we now use a separate permission handler and fixed several issues.
+    - A "server admin" with no alliances assigned will now have access to all alliances on the respective server
+    - Assigning specific alliances to the server admin will restrict them to manage only those particular alliances
+    - Buttons that shouldn't be accessible are now properly grayed out instead of providing errors
+- Notifications - Fixed issues with the mention message not appearing with notifications
+- Bot - Further improvements for Python 3.14+ support
+- Bot - Improved detection when running in a container
+- Many other minor fixes/changes
+
 ## 🛠️ v1.4.1 (Current)
 
 Quick patch for Python 3.14+ support along with some important fixes.
