@@ -1,3 +1,14 @@
+# 🛠️ Version v2.0.2 (Current)
+
+This patch fixes a few priority issues that cropped up after v2.0.1, mostly around running OCR on 512MB memory hosts, with contributions from @leoallday 
+
+* 🧠 **Low-memory OCR mode** — auto-detects small (512 MB) hosts and processes screenshots one language at a time, so multi-language uploads no longer drive the bot out of memory
+* 💾 **Crash-resume for uploads** — if the bot restarts mid-upload it recovers the screenshots already parsed instead of making you start over
+* ⏳ **OCR progress indicator** — a live progress and OCR status bar for attendance and a note to be patient during low-memory mode
+* 🤝 **Alliance management fixes** — full debugging pass done on alliance-related cogs to patch numerous minor issues proactively
+* 🎁 **Faster gift code retries** — codes that can't be confirmed on the first try (usually temporary API hiccups) are now re-tested within minutes instead of waiting for the periodic check
+* 🐛 Stability fixes for heavy OCR on limited hosts (helps keep Discord connected, tidier memory cleanup)
+
 # 🛠️ Version v2.0.1
 
 ### 📸 Attendance
