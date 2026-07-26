@@ -1,4 +1,37 @@
-# 🛠️ Version v2.0.3 (Current)
+# 🛠️ Version v2.1.1
+
+This release finishes the move to the new gift-code system: kingdom detection is out of the redemption path, members whose kingdom the game rejects are collected for you to fix, and the last remnants of alliance sync are gone.
+
+As flagged in v2.1.0, player names and Town Center levels can no longer be fetched automatically. Rather than retire the features that depend on them, this release adds proper manual editing - so names, levels and kingdoms are yours to maintain, and alliance history keeps recording those changes.
+
+* 🗺️ **Kingdom detection moved out of redemption** - redemption no longer stalls hunting for a missing kingdom; detection is now a background scan under Alliance Management → Member Kingdoms that yields to any incoming gift code, scans several members at once, reports progress in the embed and to the Alliance Log channel, and resumes where it left off after a restart
+* 🩹 **Wrong kingdoms are collected, not skipped** - members the game rejects during redemption land on a Wrong Kingdoms screen where you can set their real kingdom individually or fix a whole transferred group at once; fixing a kingdom automatically redeems the still-valid codes they missed
+* 🔁 **Auto-remove Transfers** - the old sync-based removal is back as a per-alliance toggle: when a redemption shows a member has left the alliance's kingdom, they're removed and logged. Off by default, and already on for any alliance that had auto-removal enabled before
+* ✏️ **Manual member editing** - rename players and set Town Center levels and kingdoms by hand, individually or in bulk, with every change recorded in alliance history. Member lists show how many members are still unnamed and can filter down to just those, and imports accept name, level and kingdom columns so a whole roster can be filled in from a spreadsheet
+* 🆔 **Kingdom on signup** - the ID Channel and the Register command both accept a kingdom alongside the ID for multistate alliances, so those members arrive with the right kingdom instead of waiting on detection
+* 👤 **Minister names set manually** - the API name refresh is gone, replaced by a manual entry screen under Minister settings
+* 🔄 **Alliance sync fully retired** - the sync cog, the old player API client, and the per-alliance Settings panel (sync interval, start time, sync channel messages) have all been removed, along with the remaining buttons that pointed at them
+* 🖼️ **Attendance and Bear OCR** - typing an unknown ID during review no longer tries a dead name lookup; the ID is confirmed against the alliance's kingdom and added under a placeholder name for you to rename
+* 🧵 **Queue reliability** - fixed simultaneous OCR and gift redemption wedging the process queue, and a stuck handler is now abandoned instead of blocking everything behind it
+* 📦 **Install fixes** - setuptools is required again (unpinned) to fix requirement installs during upgrades on some hosts, the build toolchain is protected from removal, and a failed install now prints the last ~15 lines of pip output for troubleshooting
+
+# 🛠️ Version v2.1.0
+
+This release keeps gift code redemption working after the gift-code redemption system changed, adds a new Member Kingdoms toolkit for the member state each redemption now requires, and rolls in the fixes that were pending.
+
+Due to the changes to the gift redemption site, which no longer allows us to automatically update player names, town center levels and kingdom, some features (such as alliance history) will likely be retired in a future release, or will need to be sourced elsewhere (eg. manually).
+
+* 🎁 **Redemption rebuilt for the new gift-code system** - the Gift Redemption API now requires each member's kingdom and dropped the captcha, so redemption was rebuilt around it; the captcha step is gone entirely and most members keep redeeming with no setup
+* 🗺️ **New Member Kingdoms tools** - a one-time cleanup under Alliance Management → Member Kingdoms that fills in every member's kingdom at the press of a button: Auto-bind alliances by their members' majority, Assign the alliance's kingdom to members missing one, and Resolve the stragglers with a no-reward probe
+* 🔓 **Home kingdom and Kingdom Lock are now separate** - Set Kingdom on an alliance just sets its home kingdom (used for redemption, never rejects anyone); a new Kingdom Lock toggle is the only thing that restricts who can be added, and only when you switch it on
+* 🔁 **Automatic transfer fix** - when a member moves to a new kingdom, redemption now detects it, corrects their kingdom on the fly and retries, so a kingdom transfer no longer means a failed reward
+* 🔄 **Alliance sync retired** - the player-info service that sync relied on was removed, so automatic nickname, level and roster refresh is no longer possible; member kingdoms are managed through Member Kingdoms instead
+* 🧵 **Redemption reliability** - alliance-wide redemption now runs even when no channel is configured (previously it failed silently and only the validation member got the code), redemptions resume properly after a restart, and rate-limited members no longer block the rest of the queue
+* 📋 **No-Shows tracking** - Attendance has a new No-Shows view that ranks each alliance's repeat absentees for Swordland Showdown and Tri-Alliance Clash, showing no-shows, attended and excused counts with a turnout rate, filterable by event and by a 30-day, 90-day or all-time window; excused absences never count against a member
+* 📢 **New Redemption Channel setting** - Alliance Settings now has a dedicated channel for redemption logs, split off from the Sync Channel; existing alliances are migrated automatically
+* 🐛 **Bug fixes** - gift code channel scanning, Set Kingdom modal interaction failures, duplicate/missing notifications in non-UTC timezones, minister rebooking, Bear views and OCR, attendance OCR sessions, safer database backups, and container memory detection, plus regression tests for all of the above
+
+# 🛠️ Version v2.0.3
 
 This release adds Power history, brings Bear Trap into Attendance, and delivers a batch of OCR, gift code, and self-hosting improvements and fixes.
 
