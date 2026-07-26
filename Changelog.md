@@ -1,4 +1,4 @@
-# 🛠️ Version v2.1.1
+# 🛠️ Version v2.1.1 (Current)
 
 This release finishes the move to the new gift-code system: kingdom detection is out of the redemption path, members whose kingdom the game rejects are collected for you to fix, and the last remnants of alliance sync are gone.
 
