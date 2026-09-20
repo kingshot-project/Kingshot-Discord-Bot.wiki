@@ -4,10 +4,12 @@
 ### 🏰 Alliances
 
 *   Add, edit, and manage multiple alliances via the per-alliance **Alliance Hub**
-*   Member operations: add (single or bulk), remove, transfer between alliances, export
-*   Automatic member sync — track nickname and town center level changes over time
+*   Member operations: add (single or bulk), remove, transfer between alliances, import and export
+*   Edit names, Town Center levels, kingdoms, Power and Combat Power by hand, one member or in bulk
+*   Member Kingdoms tools to fill in and correct the kingdom each redemption needs
+*   History of nickname, Town Center, Power and Combat Power changes over time
 *   ID Channel for member self-add, or use the `/register` slash command
-*   Per-alliance Channel Setup (ID, Activity Log, Sync Log)
+*   Per-alliance Channel Setup (ID, Activity Log, Redemption Log)
 
 ### 🎁 Gift Codes
 
@@ -22,17 +24,22 @@
 *   Event reminders for Bear Trap, Viking Vengeance, Castle Battle, KvK, Caesares Fury, and more
 *   Guided **Setup Wizard** for first-time configuration of all regular alliance events
 *   Multiple notification times per event (default 10m/5m/at-time, or custom)
+*   Separate reminders per event phase, such as each KvK phase or Tri-Alliance Clash legion
+*   Event Rotation to match an event's dates to your own server's cycle
 *   Live-updating Schedule Boards listing upcoming events per channel
 
 ### 📋 Attendance
 
-*   Track event attendance per alliance
+*   Track event attendance per alliance, from screenshots or by hand
+*   Edit a saved session later, including battle stats and per-stat MVPs
+*   No-Shows view ranking repeat absentees, with excused absences discounted
 *   Per-event and per-player reports with charts
 *   Export to CSV, TSV, or HTML
 
 ### 🐻 Bear Tracking
 
 *   Upload Bear Hunt screenshots — OCR parses damage rankings automatically
+*   Up to four trap slots, plus an optional linked farm alliance that rolls up into the main one
 *   Per-trap damage history tracking per-trap and per-player
 *   Damage trend charts over time
 
@@ -51,11 +58,12 @@
 ### 🔧 Permissions & Settings
 
 *   Tiered admin system: Global, Server, and Alliance admins
-*   Configure alliance control messages, sync behavior and logging
+*   Grant any tier to a Discord role, so every member holding it inherits that access
+*   Configure alliance control messages and logging
 
 ### 🛠️ Maintenance
 
-*   **Backup System:** Encrypted database backups with personal encryption keys
+*   **Backup System:** Encrypted database backups with personal encryption keys, and a one-time import from the JS bot
 *   **Bot Health:** Dashboard for API status, DB / disk / log monitoring
 *   **Support Tools:** Bundle recent logs + system info into a ZIP for bug reports
 *   **About / Updates:** Project links and one-click update checker
