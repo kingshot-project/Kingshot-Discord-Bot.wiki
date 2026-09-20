@@ -6,7 +6,7 @@ See the [Features](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki
 
 # 🖥️ Prerequisites
 
-Before installing the bot, you need to create a Discord Bot Account. You can do this by following the steps [here](https://github.com/kingshot-project/bot/wiki/Creating-a-Discord-Application), and save the bot token somewhere safe for use later in the installation steps.
+Before installing the bot, you need to create a Discord Bot Account. You can do this by following the steps [here](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Creating-a-Discord-Application), and save the bot token somewhere safe for use later in the installation steps.
 
 You can find system requirements for the bot [here](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/System-Requirements).
 
@@ -38,4 +38,4 @@ Once installed, see [Post-Installation](https://github.com/kingshot-project/King
 
 # ⚠️ Troubleshooting
 
-Head to the [Getting Help](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Getting-Help) page for details, or join [our discord server](https://discord.gg/apYByj6K2m) for support.
+Head to the [Common Issues](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Common-Issues) page first, then [Getting Help](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Getting-Help), or join [our discord server](https://discord.gg/apYByj6K2m) for support.
