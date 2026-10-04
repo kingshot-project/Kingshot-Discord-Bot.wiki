@@ -92,10 +92,10 @@ These are the toggles on the **Self-Registration** menu (Global Admin). The firs
 * Make sure that channel is actually set as the alliance's **ID Channel** (Channel Setup → Set ID Channel), and that players post one of the three accepted formats above; extra words like "my id is 12345" don't count. Unreadable posts are ignored unless **Reply to Invalid** is on. If the channel is set correctly and clean IDs are still ignored, ask on our [Discord](https://discord.gg/apYByj6K2m).
 
 **"The bot keeps asking players for their kingdom."**
-* That alliance is flagged **Multistate**, so there's no home kingdom to check against. Players need to post `12345678 245` in the channel, or pass the **kingdom** option to `/register`. If the alliance really is single-kingdom, clear the Multistate flag under **Member Kingdoms → Multi-Kingdom Alliances** and give it a home kingdom with **Set Kingdom**.
+* That alliance is flagged **multi-kingdom**, so there's no home kingdom to check against. Players need to post `12345678 245` in the channel, or pass the **kingdom** option to `/register`. If the alliance really is single-kingdom, unmark it as multi-kingdom under **Member Kingdoms → Alliance Kingdoms** and give it a home kingdom with **Set Kingdom**.
 
 **"A new member's kingdom says pending resolution."**
-* The bot couldn't confirm it at the time, usually because the alliance has no home kingdom yet, or the player isn't in it. They're still on the roster; fill the kingdom in from **Member Kingdoms**, or let **Detect Missing Kingdoms** find it.
+* The bot couldn't confirm it at the time, usually because the alliance has no home kingdom yet, or the player isn't in it. They're still on the roster; fill the kingdom in from **Member Kingdoms**, or let a scan find it (**Members to Fix → Scan These Now**, or **Kingdom Scan → Auto-scan**).
 
 **"Everyone who registers is called Player 12345678."**
 * Use the **Unnamed (n)** filter on the member list to find them all, then rename them with **Edit** or **Bulk Edit**. Point players at the comma form (`12345678, Name, TC 10, 245`) so the next batch names itself.

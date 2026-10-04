@@ -50,7 +50,7 @@ Once it's set up, the bot handles all of this on its own.
 
 5. **Go through the roster.** Each redemption is a single request carrying the member's ID, the code, and **their kingdom**. Members who already have the code are skipped, redemptions are timed to respect the API's rate limits, and anything that hits a temporary snag is retried automatically.
 
-6. **Notice who moved.** If the API says a member isn't in the kingdom on file, they've transferred. They're flagged and collected on the **Wrong Kingdoms** screen for you to correct. As soon as their kingdom is fixed, the bot automatically redeems the still-valid codes they missed. Alliances with **Auto-remove Transfers** turned on drop those members from the roster instead, except alliances flagged Multistate, which never auto-remove anyone.
+6. **Notice who moved.** If the API says a member isn't in the kingdom on file, they've transferred. They're flagged and collected on the **Members to Fix** screen for you to correct. As soon as their kingdom is fixed, the bot automatically redeems the still-valid codes they missed. Alliances with **Auto-remove Transfers** turned on drop those members from the roster instead, except alliances flagged multi-kingdom, which never auto-remove anyone.
 
 7. **Keep tidy.** Codes that expire are detected and removed, so your list stays current.
 
@@ -80,7 +80,8 @@ A few "failed" rows are normal, and the breakdown names each reason:
 
 * **Town Center too low / not enough spent** - a code only redeems if a player qualifies for that reward, and some VIP codes require enough spending to reach VIP 12.
 * **No kingdom on file** - the member's kingdom isn't known yet. Fill it in from **Member Kingdoms**.
-* **No longer in the kingdom on file** - they transferred. They're collected on the **Wrong Kingdoms** screen, and fixing them there redeems what they missed.
+* **No longer in the kingdom on file** - they transferred. They're collected on the **Members to Fix** screen, and fixing them there redeems what they missed.
+* **Couldn't reach the Kingshot API** - the bot lost its connection to the Gift Redemption API. Those members are retried automatically and only reported as failed after repeated attempts.
 * **No longer exists in the game** - a deleted or banned account. Remove them from the alliance.
 * **Rate-limit hiccups** get retried on their own, but may error out if it happens too often.
 
@@ -118,7 +119,7 @@ A few "failed" rows are normal, and the breakdown names each reason:
 * Members who already have a code are counted under **Already Redeemed**, which is a separate figure from Failed and needs nothing from you.
 
 **"Lots of members are 'no longer in the kingdom on file'."**
-* That's what a kingdom transfer event looks like. Open **Alliances → Member Kingdoms → Wrong Kingdoms**. You can set one member's kingdom, fix a whole transferred group at once, or let the bot detect them. Everyone you fix redeems the codes they missed automatically.
+* That's what a kingdom transfer event looks like. Open **Alliances → Member Kingdoms → Members to Fix**. You can set one member's kingdom, fix a whole transferred group at once, or let the bot scan for them. Everyone you fix redeems the codes they missed automatically.
 
 **"Validation keeps failing on my Test ID."**
 * A Test ID only works with the right **kingdom** set alongside it. Validation is a real redemption attempt, so a wrong kingdom is rejected before the code is even looked at. Clear the Test ID to fall back to rotating through alliance members, which is the more reliable default.
