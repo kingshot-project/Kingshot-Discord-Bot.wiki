@@ -9,7 +9,14 @@
 *   Member Kingdoms tools to fill in and correct the kingdom each redemption needs
 *   History of nickname, Town Center, Power and Combat Power changes over time
 *   ID Channel for member self-add, or use the `/register` slash command
-*   Per-alliance Channel Setup (ID, Activity Log, Redemption Log)
+*   Per-alliance Channel Setup (ID, Activity Log, Redemption Log, Sync Log)
+
+### 🔄 Player Sync
+
+*   Keep member names, Town Center levels, kingdoms, Power and pictures up to date from a player-data API you connect with your own API key
+*   Automatic sync on a schedule, or sync all alliances or one alliance on demand
+*   Per-alliance Sync Log channel with live progress and the changes each run found
+*   New members, the kingdom scan, gift code transfer checks and `/w` use the API once it's set up
 
 ### 🎁 Gift Codes
 

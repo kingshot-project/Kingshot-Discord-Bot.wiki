@@ -32,6 +32,7 @@
    - [🏛️ Minister Scheduling](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Minister-Scheduling)
    - [🔔 Notifications](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Notifications)
    - [🔐 Permissions](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Permissions)
+   - [🔄 Player Sync](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Player-Sync)
    - [📈 Power Change Tracking](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Power-Change-Tracking)
    - [🆘 Support Tickets](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Support-Tickets)
    - [🎨 Themes](https://github.com/kingshot-project/Kingshot-Discord-Bot/wiki/Themes)
