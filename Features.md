@@ -28,7 +28,7 @@
 
 ### 🔔 Notifications
 
-*   Event reminders for Bear Trap, Viking Vengeance, Castle Battle, KvK, Caesares Fury, and more
+*   Event reminders for Bear Trap, Viking Vengeance, Castle Battle, KvK, Cesares Fury, and more
 *   Guided **Setup Wizard** for first-time configuration of all regular alliance events
 *   Multiple notification times per event (default 10m/5m/at-time, or custom)
 *   Separate reminders per event phase, such as each KvK phase or Tri-Alliance Clash legion

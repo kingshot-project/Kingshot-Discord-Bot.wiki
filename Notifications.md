@@ -48,7 +48,7 @@ Tip: to change your events later, re-run the wizard on the same channel. It upda
 | ♾️ **Eternity's Reach** | Every 2 weeks, Tuesday | Pick one or more time slots |
 | 🏰 **Castle Battle** | Every 4 weeks, Saturday, 12:00 | Teleport Window and Battle Start phases |
 | 👑 **KvK** | Every 4 weeks, Saturday, 12:00 | Borders Open, Teleport Window, Battle Start phases |
-| ⚡ **Caesares Fury** | Every 3 weeks, over a 3-day window | Up to 5 bosses at any day/time you choose |
+| ⚡ **Cesares Fury** | Every 3 weeks, over a 3-day window | Up to 5 bosses at any day/time you choose |
 | 🔄 **Daily Reset** | Every day, 00:00 | Fixed, nothing to set |
 
 💡 These are the game's global cycles. Kingdoms don't all run on the same rotation. A cycle that lands correctly for one kingdom can be a week out for another. **Event Rotation** in the wizard corrects that. See troubleshooting below.
