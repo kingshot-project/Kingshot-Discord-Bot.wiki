@@ -83,8 +83,8 @@ If your pasted data (or the file behind the **Import** button) has a header row 
 
 The **Manage Members** screen is your roster. The controls:
 
-* **Sort** - cycle through Town Center level, name, ID, or kingdom order.
-* **Filter / Clear Filter** - narrow the list by name, ID, or kingdom.
+* **Sort** - cycle through Town Center level, name, ID, kingdom, or troop tier order.
+* **Filter / Clear Filter** - narrow the list by name, ID, kingdom, or highest troop tier, like `10` for members with a T10 troop or better.
 * **Unnamed (n)** - show only the members still called `Player 12345678`.
 * **Add Members** - add by ID or paste a list.
 * **Select IDs** - pick several members at once by pasting their IDs.
@@ -92,7 +92,9 @@ The **Manage Members** screen is your roster. The controls:
 * **Bulk Edit** - set many members at once, one `id, name, level, kingdom, power, CP` per line.
 * **Remove (n)** - remove the members you've selected.
 * **Transfer (n)** - move the selected members to another alliance.
-* **Import / Export** - bulk-import from a CSV file, or export the current view to a spreadsheet.
+* **Import / Export** - bulk-import from a CSV file, or export the current view to a spreadsheet. The export can include troop tiers.
+
+When [Player Sync](Player-Sync) has troop tiers for your members, each member shows them as `Troops T10/T9/T10` (Infantry, Cavalry and Archer).
 * **Back** - return to the alliance hub.
 
 ### Naming your members
